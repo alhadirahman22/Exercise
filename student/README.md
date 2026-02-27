@@ -63,3 +63,4 @@ Build a full-stack student management application based on the requirements belo
    - usage of `useState`, `useCallback`, and `useReducer`
    - use hook `zustand` when needed
    - clean code
+   - installation guide in README
